@@ -1,7 +1,7 @@
 (ns aoc.2026.day-02
-  (:require [clojure.java.io :as io]
-            [clojure.set :as set]
-            [clojure.string :as str]))
+  (:require
+    [clojure.java.io :as io]
+    [clojure.string :as str]))
 
 (def pattern (mapv char "roygbv"))
 
